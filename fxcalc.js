@@ -384,14 +384,8 @@ function applyRates(prefix, rates, iconEl, stEl, btn) {
 // =============================================
 // INIT
 // =============================================
-document.addEventListener('DOMContentLoaded', function() {
-  mgPairChange();
-  plPairChange();
-  // init pips: USD/JPY starts as JPY pair  hide rate group
-  var ppGrp = fxEl('pp-usd-grp');
-  if (ppGrp) ppGrp.style.display = 'none';
-  lvModeChange();
-});
+// 初期化はWordPressページ側のインラインスクリプトに委譲
+// （DOMContentLoadedはここでは呼ばない）
 
 
 // Expose public functions to window for HTML inline handlers
